@@ -5,7 +5,9 @@ Pabrik Roti adalah sebuah pabrik pembuat roti-roti yang diprogram ([Programmed B
 
 Pabrik Roti ini didasarkan pada kecerdasan tiga orang individu ([Human Intelligence v3.0](#) atau [HI v3.0](#)) yang sungguh-sungguh ingin menghasilkan karya dalam [Framework PLW](#). Sebab sebagai seseorang yang hidup, atau mampu berbuat, berpikir, dan merasakan untuk sebuah karya, bermain ([Playing](#)), belajar ([Learning](#)), dan bekerja ([Working](#)) atau [PLW](#) itu adalah hal-hal yang prioritas dan porsinya sama.
 
-Untuk sebuah karya, dengan bermain ([Playing](#)) bisa bersenang-senang dan menikmati prosesnya, dengan belajar ([Learning](#)) bisa menjadi pintar atau setidak-tidaknya bisa meningkatkan kemampuan, lalu dengan bekerja ([Working](#)) bisa menjadi mapan dan tetap menghasilkan untuk melunasi semua biaya, tagihan, hutang, bahkan mentraktir kalian. Untuk sebuah karya, [Framework PLW](#) lebih efisien dan efeknya sungguh luar biasa sehingga bisa untuk karya-karya selanjutnya.
+Untuk sebuah karya, dengan bermain ([Playing](#)) bisa bersenang-senang dan menikmati prosesnya, dengan belajar ([Learning](#)) bisa menjadi pintar atau setidak-tidaknya bisa meningkatkan kemampuan, lalu dengan bekerja ([Working](#)) bisa menjadi mapan dan tetap menghasilkan untuk melunasi semua biaya, tagihan, hutang, bahkan mentraktir kalian.
+
+Untuk sebuah karya, [Framework PLW](#) lebih efisien dan efeknya sungguh luar biasa sehingga bisa untuk karya-karya selanjutnya.
 
 ...
 
