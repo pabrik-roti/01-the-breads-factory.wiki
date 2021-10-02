@@ -20,8 +20,3 @@
 
 # Kehidupan setelah kehidupan.
 ...
-
-
-##### Salam, Kondom Berduri!
-
-###### © 2021 oleh Pabrik Roti Indonesia
