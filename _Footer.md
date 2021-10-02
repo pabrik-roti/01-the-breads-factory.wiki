@@ -1,1 +1,1 @@
-[Berandanya](https://github.com/Pabrik-Roti/Pabrik/wiki) | Pabriknya | Ceritanya | Orangnya | Rotinya
+[Berandanya](https://github.com/Pabrik-Roti/Pabrik/wiki) | [Pabriknya](https://github.com/Pabrik-Roti/Pabrik/wiki/Pabriknya) | [Ceritanya](https://github.com/Pabrik-Roti/Pabrik/wiki/Ceritanya) | [Orangnya](https://github.com/Pabrik-Roti/Pabrik/wiki/Orangnya) | [Rotinya](https://github.com/Pabrik-Roti/Pabrik/wiki/Rotinya)
