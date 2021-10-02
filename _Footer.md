@@ -1,1 +1,1 @@
-Berandanya | Pabriknya | Ceritanya | Orangnya | Rotinya
+[Berandanya](https://github.com/Pabrik-Roti/Pabrik/wiki) | Pabriknya | Ceritanya | Orangnya | Rotinya
