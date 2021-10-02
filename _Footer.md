@@ -1,0 +1,1 @@
+Berandanya | Pabriknya | Ceritanya | Orangnya | Rotinya
