@@ -5,7 +5,3 @@
 ## Pabrik Roti Indonesia (pabrikroti.idn)
 ### Pabrik Roti adalah sebuah pabrik pembuat roti-roti yang diprogram (programmed breads) dengan kerangka kerja (framework) bermain, belajar, dan bekerja.
 ### Di Pabrik Roti, berbagai macam roti dirancang, dibuat dan diprogram, serta didistribusikan, sehingga bisa disukai, dinginkan, selalu ada, selalu bertahan, dan kekal untuk memenuhi kebutuhan semua-muanya sampai berakhirnya alam semesta ini.
-
-#### Salam, Kondom Berduri!
-
-###### © 2021 oleh Pabrik Roti Indonesia
