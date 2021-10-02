@@ -1,8 +1,13 @@
 # Tukang Roti
-![Mamak Kurniawan](https://scontent-sin6-4.cdninstagram.com/v/t51.2885-15/e35/182875459_832620934350591_4718491355283983092_n.jpg?_nc_ht=scontent-sin6-4.cdninstagram.com&_nc_cat=103&_nc_ohc=6OichI2C-sgAX-sUD2j&edm=AABBvjUBAAAA&ccb=7-4&oh=de242869c719a3733658de21021e534c&oe=615F8641&_nc_sid=83d603)
-[@myreceipt](https://www.instagram.com/myreceipt/)<br>
-[@qembones](https://www.instagram.com/qembones/)<br>
-[@suwarkainde](https://www.instagram.com/suwarkainde/)<br>
+![@myreceipt](https://www.instadp.com/embedded/aHR0cHM6Ly9zY29udGVudC1vcnQyLTEuY2RuaW5zdGFncmFtLmNvbS92L3Q1MS4yODg1LTE5L3MxNTB4MTUwLzE4MDYzMzcwNV8zODc4MDMwOTk4OTE4NDQxXzc5MTYzNjI2OTU5NDcwMTc2ODFfbi5qcGc/X25jX2h0PXNjb250ZW50LW9ydDItMS5jZG5pbnN0YWdyYW0uY29tJl9uY19vaGM9ZVRldE9VV0xyQW9BWDg0d1JhZyZlZG09QUtyYWxFSUJBQUFBJmNjYj03LTQmb2g9M2M4Njc0YmNmNzg5ZjA1NTMxYjI1YmQ2OWE1MjgwYTcmb2U9NjE1RTNBQkImX25jX3NpZD01ZTMwNzI=.jpg)<br>
+[@myreceipt](https://www.instagram.com/myreceipt/)<br><br>
+
+![@qembones](https://www.instadp.com/embedded/aHR0cHM6Ly9zY29udGVudC1kZnc1LTIuY2RuaW5zdGFncmFtLmNvbS92L3Q1MS4yODg1LTE5L3MxNTB4MTUwLzE3MDE0NjE3MV80NjE0ODc1OTE4Mjk4NzhfNzUwMTIyMDA2NDQxNjQ0NDM0OF9uLmpwZz9fbmNfaHQ9c2NvbnRlbnQtZGZ3NS0yLmNkbmluc3RhZ3JhbS5jb20mX25jX29oYz1SbjNBNVBUMFpWMEFYOEJqMDFnJmVkbT1BS3JhbEVJQkFBQUEmY2NiPTctNCZvaD1mYjcxMmEwY2M4OWM5NThiZDEwYTkzZjkwOTljNDNhNCZvZT02MTVGMzlFNCZfbmNfc2lkPTVlMzA3Mg==.jpg)<br>
+[@qembones](https://www.instagram.com/qembones/)<br><br>
+
+![@suwarkainde](https://www.instadp.com/embedded/aHR0cHM6Ly9zY29udGVudC1vcnQyLTIuY2RuaW5zdGFncmFtLmNvbS92L3Q1MS4yODg1LTE5L3MxNTB4MTUwLzg0OTk4MDM5Xzg2MjA2NDQ1NzU1NTIzN185MTAyODE2ODc0NzAxMjU4NzUyX24uanBnP19uY19odD1zY29udGVudC1vcnQyLTIuY2RuaW5zdGFncmFtLmNvbSZfbmNfb2hjPWhUZm5mNlRzbFhVQVhfYjdITnomZWRtPUFLcmFsRUlCQUFBQSZjY2I9Ny00Jm9oPWJiYzhjZDg0ZDZmYWE4MjBhMzJmYmY3YzIzNjlhMDdiJm9lPTYxNUU4MzdGJl9uY19zaWQ9NWUzMDcy.jpg)<br>
+[@suwarkainde](https://www.instagram.com/suwarkainde/)<br><br>
+
 ...
 
 ##### Salam, Kondom Berduri!
