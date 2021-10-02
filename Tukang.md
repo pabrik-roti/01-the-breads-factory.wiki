@@ -6,7 +6,7 @@
 [@qembones](https://www.instagram.com/qembones/)<br><br>
 
 ![@suwarkainde](https://www.instadp.com/embedded/aHR0cHM6Ly9zY29udGVudC1vcnQyLTIuY2RuaW5zdGFncmFtLmNvbS92L3Q1MS4yODg1LTE5L3MxNTB4MTUwLzg0OTk4MDM5Xzg2MjA2NDQ1NzU1NTIzN185MTAyODE2ODc0NzAxMjU4NzUyX24uanBnP19uY19odD1zY29udGVudC1vcnQyLTIuY2RuaW5zdGFncmFtLmNvbSZfbmNfb2hjPWhUZm5mNlRzbFhVQVhfYjdITnomZWRtPUFLcmFsRUlCQUFBQSZjY2I9Ny00Jm9oPWJiYzhjZDg0ZDZmYWE4MjBhMzJmYmY3YzIzNjlhMDdiJm9lPTYxNUU4MzdGJl9uY19zaWQ9NWUzMDcy.jpg)<br>
-[@suwarkainde](https://www.instagram.com/suwarkainde/)<br><br>
+[@suwarkainde](https://www.instagram.com/suwarkainde/)<br>
 
 ...
 
