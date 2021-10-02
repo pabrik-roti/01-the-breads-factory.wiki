@@ -3,13 +3,15 @@ Pabrik Roti adalah sebuah pabrik pembuat roti-roti yang diprogram ([Programmed B
 
 ![programmed breads](https://camo.githubusercontent.com/c89280b946d5bfcb027da6209597af31dc5ada25aed025590d7679a2a688ae21/68747470733a2f2f73636f6e74656e742d73696e362d332e78782e666263646e2e6e65742f762f74312e363433352d392f3234333330363737315f343634373932363536353234373235365f353438333735353434323436383538383731335f6e2e6a70673f5f6e635f6361743d313034266363623d312d35265f6e635f7369643d373330653134265f6e635f6f68633d4e467569565f496b304b6b41582d76356c5256265f6e635f68743d73636f6e74656e742d73696e362d332e7878266f683d3639303966383462613934363733396337346536376239333036643536396161266f653d3631374435314434)
 
-Pabrik Roti ini didasarkan pada kecerdasan tiga orang individu ([Human Intelligence v3.0](#) atau [HI v3.0](#)) yang sungguh-sungguh ingin menghasilkan karya dalam [Framework PLW](#). Sebab sebagai seseorang yang hidup, atau mampu berbuat, berpikir, dan merasakan untuk sebuah karya, bermain ([Playing](#)), belajar ([Learning](#)), dan bekerja ([Working](#)) atau [PLW](#) itu adalah hal-hal yang prioritas dan porsinya sama.
+Pabrik Roti ini didasarkan pada kecerdasan tiga orang individu ([Human Intelligence v3.0](#) atau [HI v3.0](#)) yang sungguh-sungguh ingin menghasilkan karya dalam [Framework PLW](#). Sebab sebagai seseorang yang hidup, atau mampu berbuat, berpikir, dan merasakan untuk sebuah karya, bermain ([Playing](#)), belajar ([Learning](#)), dan bekerja ([Working](#)) itu adalah hal-hal yang prioritas dan porsinya sama.
 
 Untuk sebuah karya, dengan bermain ([Playing](#)) bisa bersenang-senang dan menikmati prosesnya, dengan belajar ([Learning](#)) bisa menjadi pintar atau setidak-tidaknya bisa meningkatkan kemampuan, lalu dengan bekerja ([Working](#)) bisa menjadi mapan dan tetap menghasilkan untuk melunasi semua biaya, tagihan, hutang, bahkan traktiran.
 
-Bagi seseorang yang hidup untuk sebuah karya, (di Pabrik Roti disebutnya [Bakers](#)), [Framework PLW](#) lebih efisien dan efeknya sungguh luar biasa sehingga bisa untuk karya-karya selanjutnya, bagaimanapun menyalurkannya dan apapun bentuknya atau wujudnya. Baik itu yang berupa tulisan, gambar, ilustrasi, fotografi, animasi, audio, musik, video, film, maupun gabungan di antara itu semua ([Ingredients Items](#) atau [I2](#)), mulai dari ide hingga konsep sekaligus prosesnya ([DPPD](#)), oleh Pabrik Roti dipastikan menjadi [Programmed Breads](#) dengan [High Availability](#) atau [HA](#), dan kekalan untuk memenuhi kebutuhan.
+Bagi seseorang yang hidup untuk sebuah karya, (di Pabrik Roti disebutnya [Bakers](#)), [Framework PLW](#) lebih efisien dan efeknya sungguh luar biasa sehingga bisa untuk karya-karya selanjutnya, bagaimanapun menyalurkannya dan apapun bentuknya atau wujudnya. Baik itu yang berupa tulisan, gambar, ilustrasi, fotografi, animasi, audio, musik, video, film, maupun gabungan di antara itu semua ([Ingredients Items](#) atau [I2](#)), mulai dari ide hingga konsep sekaligus prosesnya ([DPPD](#)), oleh Pabrik Roti dipastikan menjadi [Programmed Breads](#) dengan [High Availability](#) dan kekalan untuk memenuhi kebutuhan.
 
 ...
+
+Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Space-Time](#)) bagi semua [Bakers](#) dengan [Human Intelligence v3.0](#) yang menggunakan [Framework PLW](#) untuk membentuk dan melintas ruang-waktu alam semesta ini.
 
 # Bagaimana wujudnya?
 ...
