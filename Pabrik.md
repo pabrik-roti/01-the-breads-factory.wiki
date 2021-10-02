@@ -7,7 +7,7 @@ Pabrik Roti ini didasarkan pada kecerdasan tiga orang individu ([Human Intellige
 
 Untuk sebuah karya, dengan bermain ([Playing](#)) bisa bersenang-senang dan menikmati prosesnya, dengan belajar ([Learning](#)) bisa menjadi pintar atau setidak-tidaknya bisa meningkatkan kemampuan, lalu dengan bekerja ([Working](#)) bisa menjadi mapan dan tetap menghasilkan untuk melunasi semua biaya, tagihan, hutang, bahkan traktiran.
 
-Bagi seseorang yang hidup untuk sebuah karya, (di Pabrik Roti disebutnya [Bakers](#)), [Framework PLW](#) lebih efisien dan efeknya sungguh luar biasa sehingga bisa untuk karya-karya selanjutnya, bagaimanapun menyalurkannya dan apapun bentuknya atau wujudnya. Baik itu yang berupa tulisan, gambar, ilustrasi, fotografi, animasi, audio, musik, video, film, maupun gabungan di antara itu semua ([Ingredients Items](#) atau [I2](#)), mulai dari ide hingga konsep sekaligus prosesnya ([DPPD](#)), oleh Pabrik Roti dipastikan menjadi [Programmed Breads](#) dengan [High Availability](#) atau [HA](#), dan semoga saja bisa kekal untuk semua-muanya.
+Bagi seseorang yang hidup untuk sebuah karya, (di Pabrik Roti disebutnya [Bakers](#)), [Framework PLW](#) lebih efisien dan efeknya sungguh luar biasa sehingga bisa untuk karya-karya selanjutnya, bagaimanapun menyalurkannya dan apapun bentuknya atau wujudnya. Baik itu yang berupa tulisan, gambar, ilustrasi, fotografi, animasi, audio, musik, video, film, maupun gabungan di antara itu semua ([Ingredients Items](#) atau [I2](#)), mulai dari ide hingga konsep sekaligus prosesnya ([DPPD](#)), oleh Pabrik Roti dipastikan menjadi [Programmed Breads](#) dengan [High Availability](#) atau [HA](#), dan kekalan untuk memenuhi kebutuhan.
 
 ...
 
