@@ -23,3 +23,7 @@ Mulai dari konsep, proses kerja kreator, dan output karya akan menjadi produk ya
 Tujuan Pabrik Roti mengajak para kreator untuk memproduksi karya dan menjadikan Pabrik Roti sebagai tempat untuk bermain, belajar, dan berkarya.
 
 Kami berusaha untuk mempertemukan karya para kreator kepada pasarnya atau investor, dengan harapan karya dan kreatornya tetap bertahan untuk jangka yang panjang.
+
+##### Salam, Kondom Berduri!
+
+###### © 2021 oleh Pabrik Roti Indonesia
