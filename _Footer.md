@@ -1,1 +1,1 @@
-[Home-nya](https://github.com/Pabrik-Roti/Pabrik/wiki) | [Pabriknya](https://github.com/Pabrik-Roti/Pabrik/wiki/Pabrik) | [Ceritanya](https://github.com/Pabrik-Roti/Pabrik/wiki/Cerita) | [Tukangnya](https://github.com/Pabrik-Roti/Pabrik/wiki/Tukang) | [Rotinya](https://github.com/Pabrik-Roti/Pabrik/wiki/Roti)
+Salam, Kondom Berduri! © 2021 oleh Pabrik Roti Indonesia
