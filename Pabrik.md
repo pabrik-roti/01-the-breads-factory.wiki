@@ -11,7 +11,7 @@ Bagi seseorang yang hidup untuk sebuah karya, (di Pabrik Roti disebutnya [Bakers
 
 ...
 
-Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Space-Time](#)) bagi semua [Bakers](#) dengan [Human Intelligence v3.0](#) yang menggunakan [Framework PLW](#) untuk membentuk dan melintas ruang-waktu alam semesta ini.
+Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Space-Time](#)) bagi semua [Bakers](#) dengan [Human Intelligence v3.0](#) yang menggunakan [Framework PLW](#) untuk senantiasa membentuk dan melintas alam semesta ini.
 
 # Bagaimana wujudnya?
 ...
