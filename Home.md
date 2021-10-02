@@ -8,4 +8,4 @@ Di Pabrik Roti, berbagai macam roti dirancang, dibuat dan diprogram, serta didis
 
 ##### Salam, Kondom Berduri!
 
-###### © 2021 by Pabrik Roti Indonesia
+###### © 2021 oleh Pabrik Roti Indonesia
