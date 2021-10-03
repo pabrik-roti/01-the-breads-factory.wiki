@@ -13,7 +13,7 @@ Sebab dunia 0 dan 1 ([Digital](#)) hari ini mulai menjadi segalanya bagi setiap 
 
 Setiap orang tidak bisa memastikan apa saja kebutuhan semua-muanya, tapi pertemuan antara yang butuh dan yang dibutuhkan, Bakers dan Bakers, pasarnya, atau investornya, Programmed Breads dan pasarnya, atau investornya, ataupun sebaliknya, selalu bisa terjadi ketika [Programmed Breads](#) dengan [High Availability](#) sudah [Decentralized](#), tinggal terus saja merambah jaringan.
 
-Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Space-Time](#)) bagi semua [Bakers](#) dengan [Human Intelligence v3.0](#) yang leluasa menggunakan [Framework PLW](#) untuk terus membentuk dan bergerak di [Universe #3](#) ini tanpa takut kehabisan bekal berupa [Decentralized](#) [High Availability](#) [Programmed Breads](#).
+Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Space-Time](#)) bagi semua [Bakers](#) dengan [Human Intelligence v3.0](#) yang leluasa menggunakan [Framework PLW](#) untuk terus membentuk dan bergerak di [Universe #3](#) ini tanpa perlu takut kehabisan bekal berupa [Decentralized](#) [High Availability](#) [Programmed Breads](#).
 
 # Bagaimana wujudnya?
 ...
