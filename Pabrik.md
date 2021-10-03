@@ -20,7 +20,6 @@ Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Sp
 | ------------- | ------------- |
 | Tiffany Siti mau bikin roti  | Nur Catherine & Stephanie Saroh jualan roti  |
 | ![Lilik Caroline bikin roti](https://media.istockphoto.com/photos/baker-pulling-a-tray-with-hot-bread-picture-id628665554?k=20&m=628665554&s=612x612&w=0&h=udM6-Qmw33loBk4utE1N3zGwrdrbRctC79goqalcPBs=) | ![Sulis Elizabeth ngitung stok roti](https://media.istockphoto.com/photos/young-woman-merchandise-bread-in-shop-picture-id945037302?k=20&m=945037302&s=612x612&w=0&h=rEECjkc_9EwlbWz3W1nPrseyjmantjWYA4qIzta85EA=) |
-| ------------- | ------------- |
 | Lilik Caroline bikin roti  | Sulis Elizabeth ngitung stok roti  |
 
 # Remahan Pabrik Roti
