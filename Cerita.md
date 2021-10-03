@@ -3,7 +3,7 @@ Pada tahun 2147, 13,8 miliar tahun setelah alam semesta tercipta, saat usia plan
 Tapi masyarakat di mana-mana tidak pernah berhenti tercerai-berai dalam penindasan. Radiasi membuat sel-sel di dalam otak menjadi bermahkota selama bertahun-tahun. Mengikis kepedulian, kepercayaan, kewarasan, dan perasaan. Kecerdasan mengalami kemunduran dan terus mundur sampai tidak tersisa selain kecerdasan buatan di dalam jaringan.
 
 # Berakhirnya alam semesta.
-Tahun-tahun terus berlalu. Kecerdasan buatan dalam jaringan blockchain terus membangun dApp di atas sisa-sisa jaringan lama dan harapan baru dimulai, tetapi tidak bisa bertahan lama. Hampir semua sumber daya alam diolah otomatis secara desentralisasi, ada banyak air, udara yang cukup, sayangnya tidak cukup makanan atau bahan bakar untuk semua orang yang masih berjuang. Kehidupan tidak bisa bertahan apalagi berkembang dengan kekurangan nutrisi.
+Tahun-tahun terus berlalu. Kecerdasan buatan dalam jaringan terdesentralisasi blockchain terus membangun dApp di luar sisa-sisa jaringan tersentral lama dan harapan baru dimulai, tetapi tidak bisa bertahan lama. Hampir semua sumber daya alam diolah otomatis secara terdesentralisasi, ada banyak air, udara yang cukup, sayangnya tidak cukup makanan atau bahan bakar untuk semua orang yang masih berjuang. Kehidupan tidak bisa bertahan apalagi berkembang dengan rasa lapar.
 
 # Kehidupan butuh keajaiban.
 ...
