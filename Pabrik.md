@@ -16,7 +16,9 @@ Setiap orang tidak bisa memastikan apa saja kebutuhan semua-muanya, tapi pertemu
 Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Space-Time](#)) bagi semua [Bakers](#) dengan [Human Intelligence v3.0](#) yang leluasa menggunakan [Framework PLW](#) untuk terus membentuk dan bergerak di [Universe #3](#) ini tanpa perlu takut kehabisan bekal berupa [Decentralized](#) [High Availability](#) [Programmed Breads](#).
 
 # Penampakan Pabrik Roti
-|![](https://image.freepik.com/free-photo/vertical-image-female-baker-showing-bag-with-bread_171337-16155.jpg)|
+| ![Tiffany Siti - Head of Bakers](https://image.freepik.com/free-photo/baker-young-woman-puts-her-hands-up-holding-rolling-pin-wears-brown-apron-white-tshirt-opens-her-mouth-widely-adorable-cute-female-is-high-spirits-while-cooking-new-dishes-cook-concept_176532-8440.jpg)  | ![Nur Catherine + Stephanie Saroh](https://image.freepik.com/free-photo/beautiful-girls-buys-buns-bakery_1157-24886.jpg) |
+| ------------- | ------------- |
+| Programmed Breads Bakers  | Programmed Breads Bakers  |
 
 # Remahan Pabrik Roti
 ...
