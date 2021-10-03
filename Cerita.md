@@ -1,5 +1,7 @@
 Pada tahun 2047, 13,8 miliar tahun setelah alam semesta tercipta, saat usia planet bumi sudah 4,543 miliar tahun, umat manusia kembali leluasa untuk bermain, belajar, dan bekerja. Mereka berjuang untuk kembali membentuk dan bergerak di alam semesta ini sambil tetap menjalankan protokol menghadapi bencana kelaparan, kekeringan, perubahan iklim, dan atmosfer yang hancur karena virus kanker yang menyebar ke dalam kecerdasan manusia melalui radiasi gelombang partikel. Umat manusia tetap kuat dengan perjuangannya, dan untuk sementara waktu, mereka bisa bertahan.
 
+...
+
 # Berakhirnya alam semesta.
 ...
 
