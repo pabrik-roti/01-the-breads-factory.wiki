@@ -9,7 +9,9 @@ Untuk sebuah karya, dengan bermain ([Playing](#)) bisa bersenang-senang dan meni
 
 Bagi seseorang yang hidup untuk sebuah karya, (di Pabrik Roti disebutnya [Bakers](#)), [Framework PLW](#) lebih efisien dan efeknya sungguh luar biasa sehingga bisa untuk karya-karya selanjutnya, bagaimanapun menyalurkannya dan apapun bentuknya atau wujudnya. Baik itu yang berupa tulisan, gambar, ilustrasi, fotografi, animasi, audio, musik, video, film, maupun gabungan di antara itu semua ([Ingredients Items](#) atau [I2](#)), mulai dari ide hingga konsep sekaligus prosesnya ([DPPD](#)), oleh Pabrik Roti dipastikan menjadi [Decentralized](#) [High Availability](#) [Programmed Breads](#) untuk memenuhi kebutuhan.
 
-...
+Sebab dunia 0 dan 1 ([Digital](#)) hari ini mulai menjadi segalanya bagi setiap orang, seiring perkembangan waktu, untuk memenuhi kebutuhan semua-muanya, Programmed Breads tidak hanya merambah di luar jaringan atau luring ([Offline](#)), tapi juga di dalam jaringan atau daring ([Online](#)). Mulai dari media sosial, streaming, marketplace, atau menjadi Non-Fungible Token ([NFT](#)), hingga lisensi, dan royaltinya pun merambah dalam jaringan.
+
+Setiap orang tidak bisa memastikan apa saja kebutuhan semua-muanya, tapi pertemuan antara yang butuh dan yang dibutuhkan, Bakers dan Bakers, pasarnya, atau investornya, Programmed Breads dan pasarnya, atau investornya, ataupun sebaliknya, selalu terjadi ketika [Decentralized](#) [High Availability](#) [Programmed Breads](#) terus merambah jaringan.
 
 Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Space-Time](#)) bagi semua [Bakers](#) dengan [Human Intelligence v3.0](#) yang menggunakan [Framework PLW](#) untuk membentuk dan bergerak di [Universe #3](#) ini.
 
