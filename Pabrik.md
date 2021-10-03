@@ -13,7 +13,7 @@ Sebab dunia 0 dan 1 ([Digital World](#)) hari ini mulai menjadi segalanya bagi s
 
 Setiap orang tidak bisa memastikan apa saja kebutuhan semua-muanya, tapi pertemuan antara yang butuh dan yang dibutuhkan, Bakers dan Bakers, pasarnya, atau investornya, Programmed Breads dan pasarnya, atau investornya, ataupun sebaliknya, selalu bisa terjadi ketika [Programmed Breads](#) dengan [High Availability](#) sudah [Decentralized](#), tinggal terus saja merambah di dalam jaringan.
 
-Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Space-Time](#)) bagi semua [Bakers](#) dengan [Human Intelligence v3.0](#) yang leluasa menggunakan [Framework PLW](#) untuk terus membentuk dan bergerak di [Universe #3](#) ini tanpa perlu takut kehabisan bekal roti, yaitu [Decentralized](#) [High Availability](#) [Programmed Breads](#).
+Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Space-Time](#)) bagi semua [Bakers](#) dengan [Human Intelligence v3.0](#) yang leluasa menggunakan [Framework PLW](#) untuk terus membentuk dan bergerak di [Universe #3](#) ini tanpa perlu takut kehabisan bekal berupa [Decentralized](#) [High Availability](#) [Programmed Breads](#).
 
 # Penampakan Pabrik Roti
 | ![Tiffany Siti - Head of Bakers](https://image.freepik.com/free-photo/baker-young-woman-puts-her-hands-up-holding-rolling-pin-wears-brown-apron-white-tshirt-opens-her-mouth-widely-adorable-cute-female-is-high-spirits-while-cooking-new-dishes-cook-concept_176532-8440.jpg)  | ![Nur Catherine + Stephanie Saroh](https://image.freepik.com/free-photo/beautiful-girls-buys-buns-bakery_1157-24886.jpg) |
