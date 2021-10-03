@@ -1,4 +1,4 @@
-# Bagaimana terjadinya?
+# Tentang Pabrik Roti
 Pabrik Roti adalah sebuah pabrik pembuat roti-roti yang diprogram ([Programmed Breads](#)) dengan kerangka kerja ([Framework](#)) bermain ([Playing](#)), belajar ([Learning](#)), dan bekerja ([Working](#)) atau [PLW](#). Di Pabrik Roti, berbagai macam roti dirancang ([Designed](#)), dibuat ([Produced](#)) dan diprogram ([Programmed](#)), serta didistribusikan ([Distributed](#)), sehingga bisa disukai, dinginkan, selalu ada, selalu bertahan ([High Availability](#) atau [HA](#)), dan memiliki kekekalan ([Decentralized](#)) untuk memenuhi kebutuhan semua-muanya sampai berakhirnya alam semesta ini ([Universe #3](#)).
 
 ![programmed breads](https://camo.githubusercontent.com/c89280b946d5bfcb027da6209597af31dc5ada25aed025590d7679a2a688ae21/68747470733a2f2f73636f6e74656e742d73696e362d332e78782e666263646e2e6e65742f762f74312e363433352d392f3234333330363737315f343634373932363536353234373235365f353438333735353434323436383538383731335f6e2e6a70673f5f6e635f6361743d313034266363623d312d35265f6e635f7369643d373330653134265f6e635f6f68633d4e467569565f496b304b6b41582d76356c5256265f6e635f68743d73636f6e74656e742d73696e362d332e7878266f683d3639303966383462613934363733396337346536376239333036643536396161266f653d3631374435314434)
@@ -15,13 +15,13 @@ Setiap orang tidak bisa memastikan apa saja kebutuhan semua-muanya, tapi pertemu
 
 Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Space-Time](#)) bagi semua [Bakers](#) dengan [Human Intelligence v3.0](#) yang leluasa menggunakan [Framework PLW](#) untuk terus membentuk dan bergerak di [Universe #3](#) ini tanpa perlu takut kehabisan bekal berupa [Decentralized](#) [High Availability](#) [Programmed Breads](#).
 
-# Bagaimana wujudnya?
+# Penampakan Pabrik Roti
 ...
 
-# Bagaimana perjalanannya?
+# Remahan Pabrik Roti
 ...
 
-# Pertanyaan dan jawaban.
+# Pertanyaan dan Jawaban
 ...
 
 # Kenapa harus Pabrik Roti?
