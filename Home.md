@@ -4,4 +4,4 @@
 
 ## Pabrik Roti Indonesia ([pabrikroti.idn](#))
 ### Pabrik Roti adalah sebuah pabrik pembuat roti-roti yang diprogram ([Programmed Breads](#)) dengan kerangka kerja ([Framework](#)) bermain ([Playing](#)), belajar ([Learning](#)), dan bekerja ([Working](#)) atau [PLW](#).
-### Di Pabrik Roti, berbagai macam roti dirancang ([Designed](#)), dibuat ([Produced](#)) dan diprogram ([Programmed](#)), serta didistribusikan ([Distributed](#)), sehingga bisa disukai, dinginkan, selalu ada, selalu bertahan ([High Availability](#) atau [HA](#)), dan kekal untuk memenuhi kebutuhan semua-muanya sampai berakhirnya alam semesta ini ([Universe #3](#)).
+### Di Pabrik Roti, berbagai macam roti dirancang ([Designed](#)), dibuat ([Produced](#)) dan diprogram ([Programmed](#)), serta didistribusikan ([Distributed](#)), sehingga bisa disukai, dinginkan, selalu ada, selalu bertahan ([High Availability](#) atau [HA](#)), dan kekekalan ([Decentralized](#)) untuk memenuhi kebutuhan semua-muanya sampai berakhirnya alam semesta ini ([Universe #3](#)).
