@@ -16,9 +16,12 @@ Setiap orang tidak bisa memastikan apa saja kebutuhan semua-muanya, tapi pertemu
 Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Space-Time](#)) bagi semua [Bakers](#) dengan [Human Intelligence v3.0](#) yang leluasa menggunakan [Framework PLW](#) untuk terus membentuk dan bergerak di [Universe #3](#) ini tanpa perlu takut kehabisan bekal berupa [Decentralized](#) [High Availability](#) [Programmed Breads](#).
 
 # Penampakan Pabrik Roti
-| ![Tiffany Siti - Head of Bakers](https://image.freepik.com/free-photo/baker-young-woman-puts-her-hands-up-holding-rolling-pin-wears-brown-apron-white-tshirt-opens-her-mouth-widely-adorable-cute-female-is-high-spirits-while-cooking-new-dishes-cook-concept_176532-8440.jpg)  | ![Nur Catherine + Stephanie Saroh](https://image.freepik.com/free-photo/beautiful-girls-buys-buns-bakery_1157-24886.jpg) |
+| ![Tiffany Siti mau bikin roti](https://image.freepik.com/free-photo/baker-young-woman-puts-her-hands-up-holding-rolling-pin-wears-brown-apron-white-tshirt-opens-her-mouth-widely-adorable-cute-female-is-high-spirits-while-cooking-new-dishes-cook-concept_176532-8440.jpg)  | ![Nur Catherine & Stephanie Saroh jualan roti](https://image.freepik.com/free-photo/beautiful-girls-buys-buns-bakery_1157-24886.jpg) |
 | ------------- | ------------- |
 | Tiffany Siti mau bikin roti  | Nur Catherine & Stephanie Saroh jualan roti  |
+| ![Lilik Caroline bikin roti](https://media.istockphoto.com/photos/baker-pulling-a-tray-with-hot-bread-picture-id628665554?k=20&m=628665554&s=612x612&w=0&h=udM6-Qmw33loBk4utE1N3zGwrdrbRctC79goqalcPBs=) | ![Sulis Elizabeth ngitung stok roti](https://media.istockphoto.com/photos/young-woman-merchandise-bread-in-shop-picture-id945037302?k=20&m=945037302&s=612x612&w=0&h=rEECjkc_9EwlbWz3W1nPrseyjmantjWYA4qIzta85EA=) |
+| ------------- | ------------- |
+| Lilik Caroline bikin roti  | Sulis Elizabeth ngitung stok roti  |
 
 # Remahan Pabrik Roti
 ...
