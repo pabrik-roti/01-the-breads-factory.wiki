@@ -1,4 +1,4 @@
-Pada tahun 2021, 13,8 miliar tahun setelah alam semesta tercipta, saat usia planet bumi sudah 4,543 miliar tahun, umat manusia kembali leluasa untuk bermain, belajar, dan bekerja. Mereka berjuang untuk kembali membentuk dan bergerak di alam semesta ini sambil tetap menjalankan protokol menghadapi bencana kelaparan, kekeringan, perubahan iklim, dan atmosfer yang hancur karena virus kanker yang menyebar ke dalam kecerdasan manusia melalui radiasi gelombang partikel. Umat manusia tetap kuat dengan perjuangannya, dan untuk sementara waktu, mereka bisa bertahan.
+Pada tahun 2147, 13,8 miliar tahun setelah alam semesta tercipta, saat usia planet bumi sudah 4,543 miliar tahun, umat manusia kembali leluasa untuk bermain, belajar, dan bekerja. Mereka berjuang untuk kembali membentuk dan bergerak di alam semesta ini sambil tetap menjalankan protokol menghadapi bencana keserakahan, penghianatan, terbaliknya pola pikir, dan hati nurani yang rusak karena virus mahkota yang menyebar bagaikan kanker ke dalam kecerdasan manusia melalui radiasi gelombang dan partikel. Umat manusia tetap kuat dengan perjuangannya, dan untuk sementara waktu, mereka bisa bertahan.
 
 ...
 
