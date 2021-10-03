@@ -16,7 +16,7 @@ Setiap orang tidak bisa memastikan apa saja kebutuhan semua-muanya, tapi pertemu
 Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Space-Time](#)) bagi semua [Bakers](#) dengan [Human Intelligence v3.0](#) yang leluasa menggunakan [Framework PLW](#) untuk terus membentuk dan bergerak di [Universe #3](#) ini tanpa perlu takut kehabisan bekal berupa [Decentralized](#) [High Availability](#) [Programmed Breads](#).
 
 # Penampakan Pabrik Roti
-...
+|![](https://image.freepik.com/free-photo/vertical-image-female-baker-showing-bag-with-bread_171337-16155.jpg)|
 
 # Remahan Pabrik Roti
 ...
