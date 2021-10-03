@@ -18,7 +18,7 @@ Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Sp
 # Penampakan Pabrik Roti
 | ![Tiffany Siti - Head of Bakers](https://image.freepik.com/free-photo/baker-young-woman-puts-her-hands-up-holding-rolling-pin-wears-brown-apron-white-tshirt-opens-her-mouth-widely-adorable-cute-female-is-high-spirits-while-cooking-new-dishes-cook-concept_176532-8440.jpg)  | ![Nur Catherine + Stephanie Saroh](https://image.freepik.com/free-photo/beautiful-girls-buys-buns-bakery_1157-24886.jpg) |
 | ------------- | ------------- |
-| Tiffany Siti mau bikin roti  | Nur Catherine + Stephanie Saroh jualan roti  |
+| Tiffany Siti mau bikin roti  | Nur Catherine & Stephanie Saroh jualan roti  |
 
 # Remahan Pabrik Roti
 ...
