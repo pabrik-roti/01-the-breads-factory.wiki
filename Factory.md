@@ -28,7 +28,7 @@ Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Sp
 
 Ini adalah tahap dimana Pabrik Roti memulai perjalananya untuk membuat roti yang  bisa disukai, dinginkan, selalu ada, selalu bertahan (High Availability atau HA), dan memiliki kekekalan (Decentralized) untuk memenuhi kebutuhan semua-muanya sampai berakhirnya alam semesta ini (Universe #3). Dalam proses ini pabrik Pabrik Roti benar-benar mempertimbangkan bahan,rasa dan jenis roti seperti apa yang sesuai dengan resep rahasia Pabrik Roti.
 
-2.Penimbangan Bahan
+2. Penimbangan Bahan
 
 Proses penimbangan bahan adalah fase bagi seluruh baker pabrik Roti utuk mencurahkan waktu,rasa dan pikiran mereka untuk fokus memproduksi Roti dengan resep rahasia .
 
