@@ -28,31 +28,35 @@ Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Sp
 
 Ini adalah tahap dimana Pabrik Roti memulai perjalananya untuk membuat roti yang  bisa disukai, dinginkan, selalu ada, selalu bertahan (High Availability atau HA), dan memiliki kekekalan (Decentralized) untuk memenuhi kebutuhan semua-muanya sampai berakhirnya alam semesta ini (Universe #3). Dalam proses ini pabrik Pabrik Roti benar-benar mempertimbangkan bahan,rasa dan jenis roti seperti apa yang sesuai dengan resep rahasia Pabrik Roti.
 
-2. Pengadukan Adonan
+2.Penimbangan Bahan
+
+Proses penimbangan bahan adalah fase bagi seluruh baker pabrik Roti utuk mencurahkan waktu,rasa dan pikiran mereka untuk fokus memproduksi Roti dengan resep rahasia .
+
+3. Pengadukan Adonan
 
 Setelah pabrik roti menghasilkan sebuah roti, pabrik roti harus memberitahukan pada dunia kalo mereka sudah menghasilkan sebuah roti, agar orang-orang tahu ke mana jika mereka kelaparan.
 
-3. Pembulatan Adonan
+4. Pembulatan Adonan
 
 Proses pengadukan adonan yang baik akan mempermudah proses pembulatan adonan, Hal ini mengakibatkan Pabrik Roti cepat sekali didatangi oleh orang-orang yang kelaparan.Orang-orang kelaparan ini datang lalu memakanya ditempat dan  pulang membawa Roti ke rumah masing-masing.
 
-4. permentasi
+5. permentasi
 
 Mereka yang sudah merasakan kelezatan roti buatan kami membiritahukan kelzatan pada keluarga,teman ataupun kekasih mereka.Bukan hanya memberitahukan bahkan sampai tindakan mengancam ataupun memaksa keluarga mereka untuk merasakan kelezatan roti karya Pabrik Roti.
 
-5. Pencetakan Adonan
+6. Pencetakan Adonan
 
 Para korban pemaksaan ataupun si pemaksa sekarang ketagihan dengan roti karya Pabrik Roti dan meminta kepada Pabrik Roti untuk menghasilkan roti yang lebih banyak. Pabrik Roti menyetujui permintaan para pelanggan tetapi Pabrik Roti meminta bantuan kepada para konsumen yang berjenis kelamin perempuan wanita yang lebih menyukai sex dari pada uang mendaftar ke sini untuk menjadi baker.
 
-6. Pembakaran
+7. Pembakaran
 
 Walaupun sudah memiliki roti yang begitu digilai pasar, Pabrik Roti tetap terus berinovasi menggunakan resep rahasia. Bersama para Baker berkualitas Parik Roti terus bereksperiment sampai benar- benar menghasilkan roti yang bisa disukai, dinginkan, selalu ada, selalu bertahan (High Availability atau HA), dan memiliki kekekalan (Decentralized) untuk memenuhi kebutuhan semua-muanya sampai berakhirnya alam semesta ini (Universe #3)
 
-7. Pendinginan
+8. Pendinginan
 
 Beragam varian roti dari tangan para Baker ini kemudian dipasarkan sejauh mungkin yang Pabrik Roti bisa agar semua orang  dengan mudah mengkonsumsi atau setidaknya membuat pelanggan bisa merasakan kenikmatan sekali seumur hidup mereka.
 
-8. Pembungkusan
+9. Pembungkusan
 
 Pada Tahap ini semua makhluk bisa menikmati roti yang dibuat menggunakan resep rahasia Pabrik Roti (bermain,belajar dan bekerja)
 
