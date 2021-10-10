@@ -23,28 +23,38 @@ Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Sp
 | Lilik Caroline bikin roti  | Sulis Elizabeth ngitung stok roti  |
 
 # Remahan Pabrik Roti
+
 1. Pemilihan bahan
 
-orang-orang mengetahui adanya pabrik roti
+Ini adalah tahap dimana Pabrik Roti memulai perjalananya untuk membuat roti yang  bisa disukai, dinginkan, selalu ada, selalu bertahan (High Availability atau HA), dan memiliki kekekalan (Decentralized) untuk memenuhi kebutuhan semua-muanya sampai berakhirnya alam semesta ini (Universe #3). Dalam proses ini pabrik menentukan resep,bahan dan jenis roti seperti apa yang bakal dibuat.
 
 2.Pengadukan adonan
 
-orang-orang mulai mengenal produk pabrik roti
+Setelah pabrik roti menghasilkan sebuah roti,pabrik roti harus memberitahukan pada dunia kalo mereka sudah menghasilkan sebuah roti agar orang-orang tahu ke mana jika mereka kelaparan.
 
-3.coba-coba pembulatan adonan
+3. pembulatan adonan
 
-orang-orang mulai mengkonsumsi roti
+karena proses publikasi yang kencang akhirnya orang-orang yang kelaparan datang untuk membawa pulang roti ke rumah masing-masing
 
-4.pengguna permentasi
+4.permentasi
 
-5.ketagihan pencetakan adonan
+Mereka yang sudah merasakan kelezatan roti buatan kami membiritahukan kelzatan pada keluarganya,Bukan hanya memberitahukan bahkan sampai tindakan mengancam ataupun memaksa keluarga mereka untuk merasakan kelezatan roti karya Pabrik Roti.
 
-6.menjangkiti Pembakaran
+5.pencetakan adonan
 
-7.wabah Pendinginan
+Para korban pemaksaan ataupun si pemaksa sekarang ketagihan dengan roti karya Pabrik roti dan meminta kepada Pabrik Roti untuk menghasilkan roti yang lebih banyak. Pabrik Roti menyetujui permintaan para pelanggan tetapi Pabrik Roti meminta bantuan kepada para konsumen yang berjenbis kelamin perempuan wanita yang lebih menyukai sex dari pada uang mendaftar ke sini untuk menjadi baker.
+
+6. Pembakaran
+
+Walaupun sudah memiliki roti yang begitu digilai pasaran pabrik roti tidak puas begitu saja. Bersama para Baker ini Parik Roti akan terus bereksperiment sampai benar- benar menghasilkan roti yang
+
+7. Pendinginan
+
+Beragam varian roti dari tangan para Baker ini kemudian didistribusikan sejauh mungkin yang Pabrik Roti bisa agar semua orang  dengan mudah mengkonsumsi atau setidaknya membuat pelanggan bisa merasakan kenikmatan sekali seumur hidup mereka agar tidak menyesal.
 
 8.Pembungkusan
 
+Pada Tahap ini semua makhluk  bisa menikmati roti yang dibuat menggunakan resep rahasia pabrik roti (bermain,belajar dan bekerja)
 
 # Pertanyaan dan Jawaban
 ...
