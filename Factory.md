@@ -23,7 +23,25 @@ Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Sp
 | Lilik Caroline bikin roti  | Sulis Elizabeth ngitung stok roti  |
 
 # Remahan Pabrik Roti
-...
+1. Pemilihan bahan
+orang-orang mengetahui adanya pabrik roti
+
+2.Pengadukan adonan
+orang-orang mulai mengenal produk pabrik roti
+
+3.coba-coba pembulatan adonan
+orang-orang mulai mengkonsumsi roti
+
+4.pengguna permentasi
+
+5.ketagihan pencetakan adonan
+
+6.menjangkiti Pembakaran
+
+7.wabah Pendinginan
+
+8.Pembungkusan
+
 
 # Pertanyaan dan Jawaban
 ...
