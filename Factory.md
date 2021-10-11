@@ -48,7 +48,7 @@ Mereka yang sudah merasakan kelezatan roti buatan kami membiritahukan kelzatan p
 
 Para korban pemaksaan ataupun si pemaksa sekarang ketagihan dengan roti karya Pabrik Roti dan meminta kepada Pabrik Roti untuk menghasilkan roti yang lebih banyak. Pabrik Roti menyetujui permintaan para pelanggan tetapi Pabrik Roti meminta bantuan kepada para konsumen yang berjenis kelamin perempuan wanita yang lebih menyukai sex dari pada uang mendaftar ke sini untuk menjadi baker.
 
-7. Pembakaran
+7. An Event Called The Big Bang.
 
 Walaupun sudah memiliki roti yang begitu digilai pasar, Pabrik Roti tetap terus berinovasi menggunakan resep rahasia. Bersama para Baker berkualitas Parik Roti terus bereksperiment sampai benar- benar menghasilkan roti yang bisa disukai, dinginkan, selalu ada, selalu bertahan (High Availability atau HA), dan memiliki kekekalan (Decentralized) untuk memenuhi kebutuhan semua-muanya sampai berakhirnya alam semesta ini (Universe #3)
 
