@@ -40,11 +40,11 @@ Setelah pabrik roti menghasilkan sebuah roti, pabrik roti harus memberitahukan p
 
 Proses pengadukan adonan yang baik akan mempermudah proses pembulatan adonan, Hal ini mengakibatkan Pabrik Roti cepat sekali didatangi oleh orang-orang yang kelaparan.Orang-orang kelaparan ini datang lalu memakanya ditempat dan  pulang membawa Roti ke rumah masing-masing.
 
-5. permentasi
+5. The Event Horizon
 
 Mereka yang sudah merasakan kelezatan roti buatan kami membiritahukan kelzatan pada keluarga,teman ataupun kekasih mereka.Bukan hanya memberitahukan bahkan sampai tindakan mengancam ataupun memaksa keluarga mereka untuk merasakan kelezatan roti karya Pabrik Roti.
 
-6. Pencetakan Adonan
+6. The Singularity
 
 Para korban pemaksaan ataupun si pemaksa sekarang ketagihan dengan roti karya Pabrik Roti dan meminta kepada Pabrik Roti untuk menghasilkan roti yang lebih banyak. Pabrik Roti menyetujui permintaan para pelanggan tetapi Pabrik Roti meminta bantuan kepada para konsumen yang berjenis kelamin perempuan wanita yang lebih menyukai sex dari pada uang mendaftar ke sini untuk menjadi baker.
 
