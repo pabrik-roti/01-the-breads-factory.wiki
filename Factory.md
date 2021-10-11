@@ -52,7 +52,7 @@ Para korban pemaksaan ataupun si pemaksa sekarang ketagihan dengan roti karya Pa
 
 Walaupun sudah memiliki roti yang begitu digilai pasar, Pabrik Roti tetap terus berinovasi menggunakan resep rahasia. Bersama para Baker berkualitas Parik Roti terus bereksperiment sampai benar- benar menghasilkan roti yang bisa disukai, dinginkan, selalu ada, selalu bertahan (High Availability atau HA), dan memiliki kekekalan (Decentralized) untuk memenuhi kebutuhan semua-muanya sampai berakhirnya alam semesta ini (Universe #3)
 
-8. Pendinginan
+8. As [Space-Time](#) Expanded, The Universe Cooled and Matter Formed.
 
 Beragam varian roti dari tangan para Baker ini kemudian dipasarkan sejauh mungkin yang Pabrik Roti bisa agar semua orang  dengan mudah mengkonsumsi atau setidaknya membuat pelanggan bisa merasakan kenikmatan sekali seumur hidup mereka.
 
