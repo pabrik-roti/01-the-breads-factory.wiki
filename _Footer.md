@@ -1,1 +1,1 @@
-Salam, Kondom Berduri! © 2021 oleh Pabrik Roti Indonesia
+Kondom Berduri! © 2021 by Pabrik Roti Indonesia
