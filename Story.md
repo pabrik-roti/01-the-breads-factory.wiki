@@ -8,22 +8,24 @@ Tapi masyarakat di mana-mana tidak pernah berhenti tercerai-berai dalam penindas
 But society everywhere never ceases to disintegrate in oppression. Radiation keeps cells in the brain crowned for years. Erodes care, trust, sanity, and feelings. Intelligence regresses and continues to regress until there is nothing left but [Artificial Intelligence](#) in the network.
 
 ## Berakhirnya alam semesta. ([The end of the universe.](#))
-Tahun-tahun terus berlalu. Kecerdasan buatan dalam jaringan terdesentralisasi blockchain terus membangun dApp di luar sisa-sisa jaringan tersentral lama dan harapan baru dimulai, tetapi tidak bisa bertahan lama. Hampir semua sumber daya alam diolah otomatis secara terdesentralisasi, ada banyak air, udara yang cukup, sayangnya tidak cukup makanan atau bahan bakar untuk semua orang yang masih berjuang. Kehidupan tidak bisa bertahan apalagi berkembang dengan perut lapar.
+Tahun-tahun terus berlalu. [Kecerdasan Buatan](#) dalam [Jaringan Blockchain Terdesentralisasi](#) terus membangun [dApp](#) di luar sisa-sisa [Jaringan Tersentral Lama](#) dan harapan baru dimulai, tetapi tidak bisa bertahan lama. Hampir semua [Sumber Daya Alam](#) diolah otomatis secara terdesentralisasi, ada banyak air, udara yang cukup, sayangnya tidak cukup makanan atau bahan bakar untuk semua orang yang masih berjuang. Kehidupan tidak bisa bertahan apalagi berkembang dengan perut lapar.
 
-## Kehidupan butuh keajaiban.
+The years went by. [Artificial Intelligence](#) in the [Decentralized Blockchain Network](#) continues to build [dApps](#) beyond the remnants of the [Old Centralized Network](#) and new hopes are initiated, but they cannot last long. Almost all [Natural Resources](#) are processed automatically in a decentralized manner, there is plenty of water, enough air, sadly not enough food or fuel for everyone who is still struggling. Life cannot survive let alone thrive on a hungry stomach.
+
+## Kehidupan butuh keajaiban. ([Life needs a miracle.](#))
 ...
 
-## Siapa? Mengapa? Kapan?
+## Siapa? Mengapa? Kapan? ([Who? Why? When?](#))
 ...
 
-## Daya upaya dan pengorbanan.
+## Daya upaya dan pengorbanan. ([Effort and sacrifice.](#))
 ...
 
-## Masih adanya kesempatan.
+## Masih adanya kesempatan. ([There's still a chance.](#))
 ...
 
-## Membuatnya lebih baik.
+## Membuatnya lebih baik. ([Make it better.](#))
 ...
 
-## Kehidupan setelah kehidupan.
+## Kehidupan setelah kehidupan. ([Life after life.](#))
 ...
