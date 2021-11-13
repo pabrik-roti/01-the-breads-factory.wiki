@@ -30,11 +30,11 @@ Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Sp
 It is hoped that a goal will be achieved, that the Bread Factory becomes [Space-Time](#) for all [Bakers](#) with [Human Intelligence v3.0](#) who are free to use the [Framework PLW](#) to continue to shape and move in [Universe #3](#) without fear of running out of supplies in the form of [Decentralized](#) [High Availability](#) [Programmed Bread](#).
 
 # Penampakan Pabrik Roti ([The Bread Factory Presence](#))
-| ![Tiffany Siti mau bikin roti](https://image.freepik.com/free-photo/baker-young-woman-puts-her-hands-up-holding-rolling-pin-wears-brown-apron-white-tshirt-opens-her-mouth-widely-adorable-cute-female-is-high-spirits-while-cooking-new-dishes-cook-concept_176532-8440.jpg)  | ![Nur Catherine & Stephanie Saroh jualan roti](https://image.freepik.com/free-photo/beautiful-girls-buys-buns-bakery_1157-24886.jpg) |
+| ![Tiffany Siti will make bread](https://image.freepik.com/free-photo/baker-young-woman-puts-her-hands-up-holding-rolling-pin-wears-brown-apron-white-tshirt-opens-her-mouth-widely-adorable-cute-female-is-high-spirits-while-cooking-new-dishes-cook-concept_176532-8440.jpg)  | ![Nur Catherine & Stephanie Saroh selling bread](https://image.freepik.com/free-photo/beautiful-girls-buys-buns-bakery_1157-24886.jpg) |
 | ------------- | ------------- |
-| Tiffany Siti mau bikin roti  | Nur Catherine & Stephanie Saroh jualan roti  |
-| ![Lilik Caroline bikin roti](https://media.istockphoto.com/photos/baker-pulling-a-tray-with-hot-bread-picture-id628665554?k=20&m=628665554&s=612x612&w=0&h=udM6-Qmw33loBk4utE1N3zGwrdrbRctC79goqalcPBs=) | ![Sulis Elizabeth ngitung stok roti](https://media.istockphoto.com/photos/young-woman-merchandise-bread-in-shop-picture-id945037302?k=20&m=945037302&s=612x612&w=0&h=rEECjkc_9EwlbWz3W1nPrseyjmantjWYA4qIzta85EA=) |
-| Lilik Caroline bikin roti  | Sulis Elizabeth ngitung stok roti  |
+| Tiffany Siti will make bread  | Nur Catherine & Stephanie Saroh selling bread  |
+| ![Lilik Caroline makes bread](https://media.istockphoto.com/photos/baker-pulling-a-tray-with-hot-bread-picture-id628665554?k=20&m=628665554&s=612x612&w=0&h=udM6-Qmw33loBk4utE1N3zGwrdrbRctC79goqalcPBs=) | ![Sulis Elizabeth counts bread stock](https://media.istockphoto.com/photos/young-woman-merchandise-bread-in-shop-picture-id945037302?k=20&m=945037302&s=612x612&w=0&h=rEECjkc_9EwlbWz3W1nPrseyjmantjWYA4qIzta85EA=) |
+| Lilik Caroline makes bread  | Sulis Elizabeth counts bread stock  |
 
 # Remahan Pabrik Roti
 
