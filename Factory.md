@@ -23,7 +23,11 @@ Because the world of 0 and 1 ([Digital World](#)) today is starting to become ev
 
 Setiap orang tidak bisa memastikan apa saja kebutuhan semua-muanya, tapi pertemuan antara yang butuh dan yang dibutuhkan, Bakers dan Bakers, pasarnya, atau investornya, [Programmed Bread](#) dan pasarnya, atau investornya, ataupun sebaliknya, selalu bisa terjadi ketika [Programmed Bread](#) dengan [High Availability](#) sudah [Decentralized](#), tinggal terus saja merambah di dalam jaringan.
 
+Everyone can't be sure what the needs of everything are, but the meeting between those who need and those who are needed, Bakers and Bakers, the market, or its investors, [Programmed Bread](#) and the market, or its investors, or vice versa, can always occur when [Programmed Bread](#) with [High Availability](#) has [Decentralized](#), just keep venturing to penetrate on the network.
+
 Besar harapan tercapai sebuah tujuan, bahwa Pabrik Roti menjadi ruang-waktu ([Space-Time](#)) bagi semua [Bakers](#) dengan [Human Intelligence v3.0](#) yang leluasa menggunakan [Framework PLW](#) untuk terus membentuk dan bergerak di [Universe #3](#) ini tanpa perlu takut kehabisan bekal berupa [Decentralized](#) [High Availability](#) [Programmed Bread](#).
+
+It is hoped that a goal will be achieved, that the Bread Factory becomes [Space-Time](#) for all [Bakers](#) with [Human Intelligence v3.0](#) who are free to use the [Framework PLW](#) to continue to shape and move in [Universe #3](#) without fear of running out of supplies in the form of [Decentralized](#) [High Availability](#) [Programmed Bread](#).
 
 # Penampakan Pabrik Roti
 | ![Tiffany Siti mau bikin roti](https://image.freepik.com/free-photo/baker-young-woman-puts-her-hands-up-holding-rolling-pin-wears-brown-apron-white-tshirt-opens-her-mouth-widely-adorable-cute-female-is-high-spirits-while-cooking-new-dishes-cook-concept_176532-8440.jpg)  | ![Nur Catherine & Stephanie Saroh jualan roti](https://image.freepik.com/free-photo/beautiful-girls-buys-buns-bakery_1157-24886.jpg) |
