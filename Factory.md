@@ -38,44 +38,27 @@ It is hoped that a goal will be achieved, that the Bread Factory becomes [Space-
 
 # Remahan Pabrik Roti ([The Breads Factory Crumbs](#))
 
-1. Pemilihan Bahan
+1. The Cosmic Questions (Pemilihan Bahan)
 
-Ini adalah tahap dimana Pabrik Roti memulai perjalananya untuk membuat roti yang  bisa disukai, dinginkan, selalu ada, selalu bertahan (High Availability atau HA), dan memiliki kekekalan (Decentralized) untuk memenuhi kebutuhan semua-muanya sampai berakhirnya alam semesta ini (Universe #3). Dalam proses ini pabrik Pabrik Roti benar-benar mempertimbangkan bahan,rasa dan jenis roti seperti apa yang sesuai dengan resep rahasia Pabrik Roti.
+2. Infinite Expansion (Penimbangan Bahan)
 
-2. Penimbangan Bahan
+3. Big Rip (Pengadukan Adonan)
 
-Proses penimbangan bahan adalah fase bagi seluruh baker pabrik Roti utuk mencurahkan waktu,rasa dan pikiran mereka untuk fokus memproduksi Roti dengan resep rahasia .
-
-3. Pengadukan Adonan
-
-Setelah pabrik roti menghasilkan sebuah roti, pabrik roti harus memberitahukan pada dunia kalo mereka sudah menghasilkan sebuah roti, agar orang-orang tahu ke mana jika mereka kelaparan.
-
-4. Pembulatan Adonan
-
-Proses pengadukan adonan yang baik akan mempermudah proses pembulatan adonan, Hal ini mengakibatkan Pabrik Roti cepat sekali didatangi oleh orang-orang yang kelaparan.Orang-orang kelaparan ini datang lalu memakanya ditempat dan  pulang membawa Roti ke rumah masing-masing.
+4. Big Crunch (Pembulatan Adonan)
 
 5. The Event Horizon
 
-Mereka yang sudah merasakan kelezatan roti buatan kami membiritahukan kelzatan pada keluarga,teman ataupun kekasih mereka.Bukan hanya memberitahukan bahkan sampai tindakan mengancam ataupun memaksa keluarga mereka untuk merasakan kelezatan roti karya Pabrik Roti.
-
 6. The Singularity
-
-Para korban pemaksaan ataupun si pemaksa sekarang ketagihan dengan roti karya Pabrik Roti dan meminta kepada Pabrik Roti untuk menghasilkan roti yang lebih banyak. Pabrik Roti menyetujui permintaan para pelanggan tetapi Pabrik Roti meminta bantuan kepada para konsumen yang berjenis kelamin perempuan wanita yang lebih menyukai sex dari pada uang mendaftar ke sini untuk menjadi baker.
 
 7. An Event Called The Big Bang.
 
-Walaupun sudah memiliki roti yang begitu digilai pasar, Pabrik Roti tetap terus berinovasi menggunakan resep rahasia. Bersama para Baker berkualitas Parik Roti terus bereksperiment sampai benar- benar menghasilkan roti yang bisa disukai, dinginkan, selalu ada, selalu bertahan (High Availability atau HA), dan memiliki kekekalan (Decentralized) untuk memenuhi kebutuhan semua-muanya sampai berakhirnya alam semesta ini (Universe #3)
-
 8. As [Space-Time](#) Expanded, The Universe Cooled and Matter Formed.
-
-Beragam varian roti dari tangan para Baker ini kemudian dipasarkan sejauh mungkin yang Pabrik Roti bisa agar semua orang  dengan mudah mengkonsumsi atau setidaknya membuat pelanggan bisa merasakan kenikmatan sekali seumur hidup mereka.
 
 9. [Space-Time](#) Tells Matter How to Move. Matter Tells [Space-Time](#) How To Curve.
 
-Pada Tahap ini semua makhluk bisa menikmati roti yang dibuat menggunakan resep rahasia Pabrik Roti (bermain,belajar dan bekerja)
 
-# Pertanyaan dan Jawaban
+# Pertanyaan dan Jawaban ([Questions and Answers](#))
 ...
 
-# Kenapa harus Pabrik Roti?
+# Kenapa harus Pabrik Roti? ([Why Should the Breads Factory?](#))
 ...
