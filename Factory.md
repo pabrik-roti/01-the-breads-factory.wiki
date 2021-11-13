@@ -7,7 +7,7 @@ The Breads Factory is a factory that produce [Programmed Breads](#) with a [Fram
 
 Pabrik Roti ini didasarkan pada kecerdasan tiga orang individu ([Human Intelligence v3.0](#) atau [HI v3.0](#)) yang sungguh-sungguh ingin membuat roti dalam [Framework PLW](#). Sebab sebagai seseorang yang hidup, atau mampu berbuat, berpikir, dan merasakan untuk sebuah roti, bermain ([Playing](#)), belajar ([Learning](#)), dan bekerja ([Working](#)) itu adalah hal-hal yang prioritas dan porsinya sama.
 
-This Breads Factory is based on the intelligence of three individuals ([Human Intelligence v3.0](#) or [HI v3.0](#)) who really want to bake pieces of bread in the [Framework PLW](#). Because as someone who lives, or is able to do, think, and feel for a bread, [Playing](#), [Learning](#), and [Working](#) are things that have the same priority and portion.
+This Breads Factory is based on the intelligence of three individuals ([Human Intelligence v3.0](#) or [HI v3.0](#)) who really want to bake pieces of bread in the [Framework PLW](#). Because as someone who lives, or is able to do, think, and feel for a loaf of bread, [Playing](#), [Learning](#), and [Working](#) are things that have the same priority and portion.
 
 Untuk sebuah roti, dengan bermain ([Playing](#)) bisa bersenang-senang dan menikmati prosesnya, dengan belajar ([Learning](#)) bisa menjadi pintar atau setidak-tidaknya bisa meningkatkan kemampuan, lalu dengan bekerja ([Working](#)) bisa menjadi mapan dan tetap menghasilkan untuk melunasi semua biaya, tagihan, hutang, bahkan traktiran.
 
