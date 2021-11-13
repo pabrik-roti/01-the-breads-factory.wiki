@@ -3,9 +3,11 @@
 
 13.8 billion years after the creation of the [Universe](#), when the age of the planet [Earth](#) was 4.543 billion years, precisely in the year 2147 AD, mankind was free to [Play](#), [Learn](#), and [Work](#) again. They struggle to re-form and move in this [Universe](#) while still carrying out protocols to face the disasters of greed, betrayal, reversal of mindset, and a dead conscience due to the [Crown Virus](#) that spreads like [Cancer](#) into [Human Intelligence](#) through the wave and particle radiation. Humanity remained strong in its struggles, and for the time being, they could endure.
 
-Tapi masyarakat di mana-mana tidak pernah berhenti tercerai-berai dalam penindasan. Radiasi membuat sel-sel di dalam otak menjadi bermahkota selama bertahun-tahun. Mengikis kepedulian, kepercayaan, kewarasan, dan perasaan. Kecerdasan mengalami kemunduran dan terus mundur sampai tidak tersisa selain kecerdasan buatan di dalam jaringan.
+Tapi masyarakat di mana-mana tidak pernah berhenti tercerai-berai dalam penindasan. Radiasi membuat sel-sel di dalam otak menjadi bermahkota selama bertahun-tahun. Mengikis kepedulian, kepercayaan, kewarasan, dan perasaan. Kecerdasan mengalami kemunduran dan terus mundur sampai tidak tersisa selain [Kecerdasan Buatan](#) di dalam jaringan.
 
-## Berakhirnya alam semesta.
+But society everywhere never ceases to disintegrate in oppression. Radiation keeps cells in the brain crowned for years. Erodes care, trust, sanity, and feelings. Intelligence regresses and continues to regress until there is nothing left but [Artificial Intelligence](#) in the network.
+
+## Berakhirnya alam semesta. ([The end of the universe.](#))
 Tahun-tahun terus berlalu. Kecerdasan buatan dalam jaringan terdesentralisasi blockchain terus membangun dApp di luar sisa-sisa jaringan tersentral lama dan harapan baru dimulai, tetapi tidak bisa bertahan lama. Hampir semua sumber daya alam diolah otomatis secara terdesentralisasi, ada banyak air, udara yang cukup, sayangnya tidak cukup makanan atau bahan bakar untuk semua orang yang masih berjuang. Kehidupan tidak bisa bertahan apalagi berkembang dengan perut lapar.
 
 ## Kehidupan butuh keajaiban.
