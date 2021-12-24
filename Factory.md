@@ -38,23 +38,23 @@ It is hoped that a goal will be achieved, that the Bread Factory becomes [Space-
 
 # Remahan Pabrik Roti ([The Breads Factory Crumbs](#))
 
-1. The Cosmic Questions (Pemilihan Bahan)
+1. Pemilihan Bahan (The Cosmic Questions)
 
-2. Infinite Expansion (Penimbangan Bahan)
+2. Penimbangan Bahan (Infinite Expansion)
 
-3. Big Rip (Pengadukan Adonan)
+3. Pengadukan Bahan Menjadi Adonan (Big Rip)
 
-4. Big Crunch (Pembulatan Adonan)
+4. Pencetakan Adonan (Big Crunch)
 
-5. The Event Horizon
+5. Pemeriksaan Hasil Cetakan (The Event Horizon)
 
-6. The Singularity
+6. Pembakaran Menjadi Roti (The Singularity)
 
-7. An Event Called The Big Bang.
+7. Terciptanya Roti (An Event Called The Big Bang)
 
-8. As [Space-Time](#) Expanded, The Universe Cooled and Matter Formed.
+8. Penyimpanan Dan Pendinginan Roti (As [Space-Time](#) Expanded, The Universe Cooled and Matter Formed)
 
-9. [Space-Time](#) Tells Matter How to Move. Matter Tells [Space-Time](#) How To Curve.
+9. Pendistribusian Roti ([Space-Time](#) Tells Matter How to Move. Matter Tells [Space-Time](#) How To Curve)
 
 
 # Pertanyaan dan Jawaban ([Questions and Answers](#))
