@@ -57,10 +57,10 @@ It is hoped that a goal will be achieved, that the Bread Factory becomes [Space-
 9. Pendistribusian Roti ([Space-Time](#) Tells Matter How to Move. Matter Tells [Space-Time](#) How To Curve)
 
 # Pertanyaan dan Jawaban ([Questions and Answers](#))
-Agar kenyang, enaknya makan apa?
+Agar kenyang, makan apa?
 Makan roti agar kenyang.
 
-To be full, what do you like to eat?
+To be full, what do you eat?
 Eat bread to be full.
 
 # Kenapa harus Pabrik Roti? ([Why Should the Breads Factory?](#))
