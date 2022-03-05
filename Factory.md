@@ -64,6 +64,6 @@ To be full, what do you eat?
 Eat bread to be full.
 
 # Kenapa harus Pabrik Roti? ([Why Should the Breads Factory?](#))
-Karena makan roti agar kenyang, jadi harus ada Pabrik Roti. Bukankah masih banyak yang lapar?!?!
+Karena makan roti agar kenyang, jadi harus ada Pabrik Roti. Bukankah banyak yang masih lapar?!?!
 
 Since eating bread to be full, there must be the Breads Factory. Aren't many still hungry?!?!
