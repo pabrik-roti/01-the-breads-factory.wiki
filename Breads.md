@@ -15,4 +15,4 @@ There is ten thousand (10000) unique logo in this NFT project that builds genera
 
 SMART CONTRACT: [0x6710E0f18270bE32F9590503E306997B3162B83e](https://polygonscan.com/token/0x6710E0f18270bE32F9590503E306997B3162B83e)
 
-Lazy minting is available here: [rotilogo.straight-line.org](https://rotilogo.straight-line.org/) (while supplies last).
+Lazy minting is available here: [MINTING LOGO PABRIK ROTI](https://polygonscan.com/token/0x6710E0f18270bE32F9590503E306997B3162B83e#writeContract) (while supplies last).
