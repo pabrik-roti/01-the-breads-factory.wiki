@@ -5,7 +5,7 @@ The ROTY BROI is a collection of 1047 unique generative and handpicked #NFTs, th
 
 SMART CONTRACT: [0x6d2723cb02c558cf67473dc959ac08737b6129a9](https://polygonscan.com/address/0x6d2723cb02c558cf67473dc959ac08737b6129a9)
 
-Lazy minting is available here: [rotybroi.endhonesa.com](https://rotybroi.endhonesa.com/) (while supplies last).
+Lazy minting is available here: [MINTING THE ROTY BROI](https://polygonscan.com/address/0x6d2723cb02c558cf67473dc959ac08737b6129a9#writeContract) (while supplies last).
 ### [2021/12 - The BANDANA OBJKTs](#)
 Postponed because The Melting Land happen...
 ### [2021/11 - LOGO PABRIK ROTI](https://opensea.io/collection/logo-pabrik-roti)
